@@ -1,4 +1,4 @@
-def main() -> int:
+fffffffffffffffffffffffffffffffffffdef main() -> int:
     """Entry point for the teset command."""
     print("Hello from teset!")
     return 0
